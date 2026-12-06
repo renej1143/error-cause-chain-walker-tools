@@ -1,0 +1,17 @@
+{
+  "name": "error-cause-chain-walker-tools",
+  "version": "0.1.0",
+  "description": "Reads an error's cause chain into a list of snapshots or one log string.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [],
+  "license": "MIT",
+  "dependencies": {}
+}
